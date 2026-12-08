@@ -1,0 +1,19 @@
+# python-checkout-sms-resend-sms-resend-ecommerce-python-m
+
+> Python checkout example that resends a stuck verification SMS and returns its delivery state.
+
+## What this repository proves
+
+User outcome: A typed order workflow that decides when to resend a verification SMS and surfaces its delivery events.
+Use case: checkout-verification
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.resend_sms`
+
+Infrai capabilities used: sms.resend, sms.events
+Runnable entry points: see README.md
+Verification sources: `tests/test_verification_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
